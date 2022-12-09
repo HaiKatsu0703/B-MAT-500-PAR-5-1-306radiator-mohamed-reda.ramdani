@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+##
+## EPITECH PROJECT, 2022
+## 306radiator [WSL: Ubuntu-22.04]
+## File description:
+## main
+##
+
+import sys
+from src.error_handling import *
+
+def main(argv):
+    try:
+        if args_handling(argv) == 84:
+            exit(84)
+    except IOError:
+        print("IOERROR")
+    return
+
+
+if (__name__ == "__main__"):
+    main(sys.argv)
