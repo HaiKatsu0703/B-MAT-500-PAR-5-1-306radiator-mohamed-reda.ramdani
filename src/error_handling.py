@@ -41,7 +41,7 @@ def args_handling(argv):
         mtr.matrix_part()
     elif len(sys.argv) == 6:
         sp = SecondPart()
-        if sp.room_size < 1 or sp.room_size <= sp.rad_x or sp.room_size <= sp.rad_y:
+        if sp.room_size < 1 or sp.room_size <= sp.rad_x or sp.room_size <= sp.rad_y or sp.room_size <= sp.room_point_x or sp.room_size <= sp.room_point_y:
             print("ERROR : Invalid parameters", file=sys.stderr)
             return 84
         sp.second_part()
