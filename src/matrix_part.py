@@ -2,9 +2,9 @@ import sys
 
 class Matrix:
     def __init__(self):
-        self.room_size = sys.argv[1]
-        self.rad_coord_x = sys.argv[2]
-        self.rad_coord_y = sys.argv[3]
+        self.room_size = int(sys.argv[1])
+        self.rad_coord_x = int(sys.argv[2])
+        self.rad_coord_y = int(sys.argv[3])
         self.list_args = []
 
 

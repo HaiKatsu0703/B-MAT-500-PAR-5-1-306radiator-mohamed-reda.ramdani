@@ -2,11 +2,11 @@ import sys
 
 class SecondPart:
     def __init__(self):
-        self.room_size = sys.argv[1]
-        self.rad_x = sys.argv[2]
-        self.rad_y = sys.argv[3]
-        self.room_point_x = sys.argv[4]
-        self.room_point_y = sys.argv[5]
+        self.room_size = int(sys.argv[1])
+        self.rad_x = int(sys.argv[2])
+        self.rad_y = int(sys.argv[3])
+        self.room_point_x = int(sys.argv[4])
+        self.room_point_y = int(sys.argv[5])
         self.list_args = []
 
 
