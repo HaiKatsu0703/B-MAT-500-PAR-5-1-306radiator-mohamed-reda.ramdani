@@ -1,7 +1,9 @@
 import sys
+from src.matrix_part import *
 
 class SecondPart:
     def __init__(self):
+        self.mtx  = Matrix()
         self.room_size = int(sys.argv[1])
         self.rad_x = int(sys.argv[2])
         self.rad_y = int(sys.argv[3])
@@ -16,6 +18,10 @@ class SecondPart:
 
 
     def second_part(self):
-        self.put_args_in_list()
-        print("self.room_size =", self.room_size, "\tself.rad_x =", self.rad_x, "\tself.rad_y =", self.rad_y, "\tself.room_point_x =", self.room_point_x, "\tself.room_point_y =", self.room_point_y)
-        print("self.list_args =", self.list_args)
+        self.mtx.create_matrix()
+        self.mtx.fill_diagonal(0, self.room_size + 1)
+        self.mtx.fill_diagonal((self.room_size**2 - 1) - (self.room_size), self.room_size*self.room_size)
+        self.mtx.fill_matrix()
+        gaussian = self.mtx.test()
+        point_room = self.room_size * self.room_point_x + self.room_point_y
+        print(round(gaussian[point_room] + 0.001, 1))
